@@ -1,0 +1,88 @@
+/* Style 1 */
+
+/* Body */
+body {
+  font-family: Arial, sans-serif; 
+  background-color: #f0f8ff;      
+  color: #222222;                
+  margin: 0;
+  padding: 0;
+}
+
+/* Main Heading */
+h1 {
+  color: #003366; 
+}
+
+/* Nav */
+nav {
+  background-color: #333333; 
+  padding: 0.5em;
+}
+nav a {
+  color: #f8f8f8;             
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.5em 1em;
+  border-right: 1px solid #f8f8f8;
+}
+nav a:last-child {
+  border-right: none;
+}
+
+/* Sections */
+section {
+  padding: 1em;
+  background-color: #ffffff;   
+  border: 3px solid #666666;  
+  border-style: solid;         
+  margin: 1em 0;
+}
+section h2 {
+  font-family: Georgia, serif; 
+}
+#high-level h3 {
+  color: #006400; 
+}
+
+/* Favorite Language Image */
+section#favorite img {
+  float: left;
+  margin-right: 1em;
+  margin-bottom: 0.5em;
+}
+
+/* Top Programmers */
+section#top-programmers figure {
+  display: inline-block;
+  margin: 1em;
+  text-align: center;
+}
+section#top-programmers figcaption {
+  text-align: center;
+}
+
+/* Glossary */
+section#glossary dt {
+  font-weight: bold;
+  float: left;
+  width: 150px;
+  margin-right: 50px;
+}
+section#glossary dd {
+  margin: 0 0 0.5em 200px;
+}
+section#glossary dt:nth-of-type(n+2) {
+  border-top: 1px solid #cccccc;
+  padding-top: 0.5em;
+}
+
+/* Footer link */
+footer a {
+  background-color: #333333;
+  color: #ffffff;
+  padding: 0.5em 1em;
+  border-radius: 10px;
+  display: inline-block;
+  text-decoration: none;
+}

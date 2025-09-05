@@ -1,0 +1,91 @@
+/* Style 2 */
+
+/* Body */
+body {
+  font-family: "Tahoma", serif; 
+  background-color: #222222;             
+  color: #eaeaea;                      
+  margin: 0;
+  padding: 0;
+}
+
+/* Main Heading */
+h1 {
+  color: #ffebcd; 
+}
+
+/* Nav */
+nav {
+  background-color: #e0e0e0; 
+  padding: 1em;
+  float: left; 
+  width: 180px;
+}
+nav a {
+  display: block;   
+  color: #111111;   
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.5em 1em;
+}
+
+/* Sections */
+section {
+  padding: 1em;
+  margin: 1em 0 1em 200px; 
+  background-color: #444444; 
+  border: 4px dashed #999999; 
+}
+section h2 {
+  font-family: "Courier New", monospace; 
+}
+#high-level h3 {
+  color: #ff4500; 
+  font-family: Tahoma, sans-serif;
+}
+
+/* Favorite Language Image */
+section#favorite img {
+  float: right;
+  margin-left: 2em;
+  margin-bottom: 1em;
+}
+
+#favorite::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+/* Top Programmers */
+section#top-programmers figure {
+  display: inline-block;
+  margin: 1em;
+  text-align: center;
+}
+section#top-programmers figcaption {
+  text-align: center;
+}
+
+/* Glossary */
+#glossary dt {
+  font-weight: bold;
+  color: #ffd700;
+}
+#glossary dd {
+  color: #eaeaea; 
+}
+#glossary dt:nth-of-type(odd),
+#glossary dd:nth-of-type(odd) {
+  background-color: #333333; 
+  padding: 0.5em;
+}
+
+/* Footer link */
+footer a {
+  background-color: #ff6347; 
+  color: #ffffff;
+  padding: 0.5em 1em;
+  border-radius: 10px;
+  display: inline-block;
+  text-decoration: none;
+}
